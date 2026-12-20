@@ -38,3 +38,17 @@ This PowerShell script automates the extraction of all tables from a specified S
 - PowerShell 5.0 or later
 - SQL Server with integrated security enabled
 - Appropriate permissions to read from the target database
+
+## License
+
+This project is licensed under the MIT License.
+
+Copyright © 2022 Markus Begerow.
+
+See the [LICENSE](LICENSE) file for details.
+
+## Author
+
+[Markus Begerow](https://www.markus-begerow.de/)
+
+Strategic Advisor for Data, AI and Blockchain
